@@ -16,15 +16,6 @@ We develop independent software products across different areas of technology.
 
 Our products are designed to solve real problems, simplify complex tasks, and make powerful capabilities accessible to everyone.
 
-## Products
-
-| Product | Description | Status |
-|---|---|---|
-| Game VPN | Connect remote devices through a virtual network for LAN gaming. | In Development |
-| Better HTML | A visual environment for building and editing web pages. | In Development |
-
-*Product names and details may evolve during development.*
-
 ## Our Principles
 
 - **Engineering First** — Quality, reliability, and thoughtful architecture.
